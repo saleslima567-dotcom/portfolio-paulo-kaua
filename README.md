@@ -8,10 +8,10 @@ Portfólio pessoal de um estudante de **Análise e Desenvolvimento de Sistemas**
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| **[LearnPlay](https://github.com/saleslima567-dotcom/Learn-Play)** | Plataforma acadêmica de cursos online com catálogo, autenticação por sessão, perfis de acesso, matrículas, favoritos, aulas, avaliações, certificados e progresso. Inclui proteção CSRF, limites de requisições de autenticação, cabeçalhos de segurança, testes automatizados e auditoria de dependências na CI. | React 19, TypeScript, Flask, PostgreSQL, Tailwind CSS, Docker, GitHub Actions |
+| **[LearnPlay](https://github.com/saleslima567-dotcom/Learn-Play)** | Plataforma acadêmica com catálogo filtrável, favoritos, retomada de aulas, progresso e avaliações. Inclui curso de Python com exercícios e materiais, certificados com link verificável e checkout simulado com Pix, crédito, débito e comprovante em PDF. | React 19, TypeScript, Flask, PostgreSQL, Docker, Render |
 | **[Inventário de Softwares de TI](https://github.com/saleslima567-dotcom/Cadastro-de-Inventario-de-Softwares-de-TI.)** | Sistema de gestão de licenças com contas individuais, API REST, autenticação por sessão, CRUD, dashboard de vencimentos, filtros e exportações CSV/JSON; dados armazenados no Cloudflare D1. | HTML, CSS, JavaScript puro, Cloudflare Workers, D1 (SQLite), GitHub Actions |
 
-O **LearnPlay é um protótipo acadêmico**: pagamento e reprodução de vídeo são demonstrativos; não há cobrança real ou streaming. O **Inventário** utiliza backend em Cloudflare Workers e persistência no banco D1. A versão atual não envia alertas automáticos por e-mail nem oferece recuperação de senha.
+No **LearnPlay**, a matrícula gratuita é imediata. Nos cursos pagos, o acesso é liberado após a simulação de pagamento, com Pix por QR Code de teste ou cartão fictício. A reprodução de vídeo também é demonstrativa. O **Inventário** utiliza backend em Cloudflare Workers e persistência no banco D1. A versão atual não envia alertas automáticos por e-mail nem oferece recuperação de senha.
 
 **Demonstrações:** [LearnPlay](https://learnplay-lzk9.onrender.com/) · [Inventário de Softwares — versão com D1](https://cadastro-de-inventario-de-softwares-de-ti.lokokaua567.workers.dev/)
 
@@ -35,7 +35,7 @@ Clone o repositório e abra `index.html` no navegador. Não é necessário execu
 
 - Layout responsivo para desktop e celular.
 - Identidade visual do portfólio em tons de creme e verde.
-- Capturas da catálogo público do LearnPlay e da interface do Inventário. A captura do Inventário usa dados fictícios em ambiente local.
+- Capturas do catálogo público do LearnPlay e da interface do Inventário. A captura do Inventário usa dados fictícios em ambiente local.
 - Navegação por âncoras, foco visível e atalho para pular direto ao conteúdo.
 
 ## Publicação
