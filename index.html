@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f5f3e9" />
-    <meta name="description" content="Portfólio de Paulo Kauã, estudante de Análise e Desenvolvimento de Sistemas. Conheça os projetos LearnPlay e Inventário de Softwares." />
+    <meta name="description" content="Portfólio de Paulo Kauã, estudante de Análise e Desenvolvimento de Sistemas. Conheça o LearnPlay, o Inventário de Softwares e o Inventory Guard." />
     <title>Paulo Kauã | Portfólio de desenvolvimento web</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -59,9 +59,9 @@
             </figure>
 
             <div class="project-copy">
-              <p>Quem estuda pode filtrar o catálogo, retomar a última aula e acompanhar o progresso. O curso de Python inclui aulas escritas, exercícios com feedback e o código de um projeto para baixar.</p>
-              <p>Ao concluir um curso, o aluno pode compartilhar o certificado por um link de verificação. Nos cursos pagos, a matrícula é liberada após simular Pix com QR Code, crédito ou débito, com comprovante em PDF.</p>
-              <p class="stack">React · TypeScript · Flask · PostgreSQL</p>
+              <p>O aluno pode buscar cursos e aulas, salvar favoritos e retomar de onde parou. O cadastro confirma o e-mail por um link, e a recuperação de senha usa o endereço da conta.</p>
+              <p>Ao concluir as aulas, o aluno confirma seu nome completo para emitir o certificado, que pode ser salvo em PDF e compartilhado por um link de verificação. As matrículas pagas têm checkout simulado e comprovante em PDF.</p>
+              <p class="stack">React · TypeScript · Flask · PostgreSQL · Brevo</p>
               <div class="project-links">
                 <a class="button" href="https://learnplay-lzk9.onrender.com/" aria-label="Ver demonstração do LearnPlay">
                   Ver demonstração <span class="arrow" aria-hidden="true">↗︎</span>
@@ -70,7 +70,7 @@
                   Ver código <span class="arrow" aria-hidden="true">↗︎</span>
                 </a>
               </div>
-              <p class="project-note">Protótipo acadêmico. O checkout usa dados fictícios e não realiza cobranças.</p>
+              <p class="project-note">Protótipo acadêmico com simulação de Pix, crédito e débito.</p>
             </div>
           </article>
 
@@ -102,6 +102,31 @@
               <p class="project-note">Os avisos de renovação aparecem no painel do sistema.</p>
             </div>
           </article>
+          <article class="project inventory-guard" id="inventory-guard" aria-labelledby="inventory-guard-titulo">
+            <header class="project-heading">
+              <p class="project-type">Estoque e pedidos</p>
+              <h3 id="inventory-guard-titulo">Inventory Guard</h3>
+            </header>
+
+            <figure class="project-figure">
+              <div class="project-image">
+                <img src="assets/inventory-guard.jpg" alt="Tela de acesso do Inventory Guard ilustrando duas solicitações para a última unidade de um produto" width="1200" height="780" loading="lazy" />
+              </div>
+              <figcaption>Inventory Guard · Tela de acesso</figcaption>
+            </figure>
+
+            <div class="project-copy">
+              <p>API e painel de estoque para cadastrar produtos, registrar pedidos e acompanhar as movimentações.</p>
+              <p>Quando dois pedidos disputam a última unidade, o banco aprova apenas um. Reenviar o mesmo pedido retorna o registro anterior sem baixar o estoque de novo.</p>
+              <p class="stack">TypeScript · Cloudflare Workers · D1 · Fastify e PostgreSQL na versão local</p>
+              <div class="project-links">
+                <a class="button" href="https://inventory-guard.lokokaua567.workers.dev/app" aria-label="Abrir o painel protegido do Inventory Guard">
+                  Abrir Inventory Guard <span class="arrow" aria-hidden="true">↗︎</span>
+                </a>
+              </div>
+              <p class="project-note">O painel publicado exige uma chave de acesso.</p>
+            </div>
+          </article>
         </section>
 
         <section class="about" id="sobre" aria-labelledby="titulo-sobre">
@@ -109,6 +134,7 @@
           <div class="about-copy">
             <p class="about-lead">Gosto de entender o que acontece depois de um clique.</p>
             <p>Tenho estudado como a interface conversa com o servidor, quais regras a API aplica e como os dados ficam salvos. Também coloco os projetos no ar para acompanhar o processo inteiro, do código ao deploy.</p>
+            <p>Na implementação dos bancos de dados destes projetos, usei inteligência artificial como apoio enquanto praticava a integração com PostgreSQL e Cloudflare D1.</p>
             <div class="toolkit">
               <h3>Ferramentas que uso</h3>
               <p>Além das tecnologias dos projetos, uso GitHub Actions para automatizar verificações, pytest para testar a API do LearnPlay e Docker para rodar o projeto localmente.</p>

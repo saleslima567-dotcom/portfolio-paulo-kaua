@@ -8,12 +8,17 @@ Portfólio pessoal de um estudante de **Análise e Desenvolvimento de Sistemas**
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| **[LearnPlay](https://github.com/saleslima567-dotcom/Learn-Play)** | Plataforma acadêmica com catálogo filtrável, favoritos, retomada de aulas, progresso e avaliações. Inclui curso de Python com exercícios e materiais, certificados com link verificável e checkout simulado com Pix, crédito, débito e comprovante em PDF. | React 19, TypeScript, Flask, PostgreSQL, Docker, Render |
-| **[Inventário de Softwares de TI](https://github.com/saleslima567-dotcom/Cadastro-de-Inventario-de-Softwares-de-TI.)** | Sistema de gestão de licenças com contas individuais, API REST, autenticação por sessão, CRUD, dashboard de vencimentos, filtros e exportações CSV/JSON; dados armazenados no Cloudflare D1. | HTML, CSS, JavaScript puro, Cloudflare Workers, D1 (SQLite), GitHub Actions |
+| **[LearnPlay](https://github.com/saleslima567-dotcom/Learn-Play)** | Plataforma de cursos com confirmação de e-mail no cadastro, recuperação de senha, catálogo, favoritos, aulas, avaliações e certificados com nome completo, PDF e link de verificação. O checkout simula Pix, crédito e débito e gera comprovante em PDF. | React, TypeScript, Flask, PostgreSQL, Brevo |
+| **[Inventário de Softwares de TI](https://github.com/saleslima567-dotcom/Cadastro-de-Inventario-de-Softwares-de-TI.)** | Gestão de softwares e licenças por conta, com cadastro e edição de itens, acompanhamento de vencimentos, filtros e exportações CSV e JSON. | HTML, CSS, JavaScript, Cloudflare Workers, D1 |
+| **[Inventory Guard](https://inventory-guard.lokokaua567.workers.dev/app)** | API e painel de estoque com registro de pedidos, controle de compras simultâneas da última unidade e proteção contra baixa duplicada ao reenviar um pedido. O painel exige chave de acesso. | TypeScript, Cloudflare Workers e D1 na publicação, Fastify e PostgreSQL na versão local |
 
-No **LearnPlay**, a matrícula gratuita é imediata. Nos cursos pagos, o acesso é liberado após a simulação de pagamento, com Pix por QR Code de teste ou cartão fictício. A reprodução de vídeo também é demonstrativa. O **Inventário** utiliza backend em Cloudflare Workers e persistência no banco D1. A versão atual não envia alertas automáticos por e-mail nem oferece recuperação de senha.
+O LearnPlay é um protótipo acadêmico com pagamentos simulados e reprodução de vídeo demonstrativa.
 
-**Demonstrações:** [LearnPlay](https://learnplay-lzk9.onrender.com/) · [Inventário de Softwares — versão com D1](https://cadastro-de-inventario-de-softwares-de-ti.lokokaua567.workers.dev/)
+### Uso de IA no desenvolvimento
+
+Usei inteligência artificial como apoio na implementação dos bancos de dados dos projetos apresentados. Esse trabalho faz parte da minha prática com a integração das aplicações ao PostgreSQL e ao Cloudflare D1.
+
+[LearnPlay no Render](https://learnplay-lzk9.onrender.com/) · [Inventário de Softwares no Cloudflare](https://cadastro-de-inventario-de-softwares-de-ti.lokokaua567.workers.dev/) · [Tela de acesso do Inventory Guard](https://inventory-guard.lokokaua567.workers.dev/app)
 
 ## Como executar o portfólio
 
@@ -23,7 +28,7 @@ O portfólio é um site estático escrito em HTML e CSS. Pode ser aberto sem ins
 portfolio-paulo-kaua/
 ├── index.html   # Conteúdo, projetos e links
 ├── style.css    # Layout, estilo visual e responsividade
-├── assets/      # Capturas das interfaces em WebP
+├── assets/      # Capturas das interfaces
 ├── wrangler.jsonc # Configuração de deploy e previews Cloudflare
 ├── .assetsignore  # Exclui arquivos internos da publicação
 └── README.md
@@ -46,7 +51,7 @@ O portfólio está hospedado no **Cloudflare Workers** e possui integração **C
 
 ## Atualização dos projetos
 
-Os dois projetos exibidos estão definidos no `index.html`. Se os recursos, links ou tecnologias mudarem, atualize a descrição, as tecnologias, os links e, quando necessário, as capturas de tela.
+Os três projetos exibidos estão definidos no `index.html`. Se os recursos, links ou tecnologias mudarem, atualize a descrição, as tecnologias, os links e, quando necessário, as capturas de tela.
 
 Os links de demonstração devem ser conferidos antes de divulgar o portfólio em currículos ou candidaturas.
 

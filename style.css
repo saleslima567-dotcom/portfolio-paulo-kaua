@@ -200,6 +200,11 @@ h2 {
   grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
 }
 
+.project.inventory-guard {
+  --project-ink: #185744;
+  --project-mat: #dcebe2;
+}
+
 .project-heading,
 .project-copy { grid-column: 2; }
 
@@ -297,6 +302,7 @@ h2 {
 }
 
 .about-copy { max-width: 54ch; }
+.about-copy > p + p { margin-top: .75rem; }
 
 .about-lead {
   margin-bottom: .75rem;
