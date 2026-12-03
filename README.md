@@ -10,7 +10,7 @@ Portfólio pessoal de um estudante de **Análise e Desenvolvimento de Sistemas**
 | --- | --- | --- |
 | **[LearnPlay](https://github.com/saleslima567-dotcom/Learn-Play)** | Plataforma de cursos com confirmação de e-mail no cadastro, recuperação de senha, catálogo, favoritos, aulas, avaliações e certificados com nome completo, PDF e link de verificação. O checkout simula Pix, crédito e débito e gera comprovante em PDF. | React, TypeScript, Flask, PostgreSQL, Brevo |
 | **[Inventário de Softwares de TI](https://github.com/saleslima567-dotcom/Cadastro-de-Inventario-de-Softwares-de-TI.)** | Gestão de softwares e licenças por conta, com cadastro e edição de itens, acompanhamento de vencimentos, filtros e exportações CSV e JSON. | HTML, CSS, JavaScript, Cloudflare Workers, D1 |
-| **[Inventory Guard](https://inventory-guard.lokokaua567.workers.dev/app)** | API e painel de estoque com registro de pedidos, controle de compras simultâneas da última unidade e proteção contra baixa duplicada ao reenviar um pedido. O painel exige chave de acesso. | TypeScript, Cloudflare Workers e D1 na publicação, Fastify e PostgreSQL na versão local |
+| **[Inventory Guard](https://inventory-guard.lokokaua567.workers.dev/app)** | API e painel de estoque com registro de pedidos, controle de compras simultâneas da última unidade e proteção contra baixa duplicada ao reenviar um pedido. **Em desenvolvimento, sem previsão de conclusão.** O painel exige chave de acesso. | TypeScript, Cloudflare Workers e D1 na publicação, Fastify e PostgreSQL na versão local |
 
 O LearnPlay é um protótipo acadêmico com pagamentos simulados e reprodução de vídeo demonstrativa.
 
