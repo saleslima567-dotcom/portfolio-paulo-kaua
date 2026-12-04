@@ -8,11 +8,11 @@ Portfólio pessoal de um estudante de **Análise e Desenvolvimento de Sistemas**
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| **[LearnPlay](https://github.com/saleslima567-dotcom/Learn-Play)** | Plataforma de cursos com confirmação de e-mail no cadastro, recuperação de senha, catálogo, favoritos, aulas, avaliações e certificados com nome completo, PDF e link de verificação. O checkout simula Pix, crédito e débito e gera comprovante em PDF. | React, TypeScript, Flask, PostgreSQL, Brevo |
+| **[LearnPlay](https://github.com/saleslima567-dotcom/Learn-Play)** | Plataforma acadêmica de ensino com quatro cursos, 13 aulas escritas e 24 questões em oito módulos. Inclui acompanhamento de progresso, painel do professor para editar aulas e avaliações, e emissão de certificados. | React, TypeScript, Flask, PostgreSQL, Brevo |
 | **[Inventário de Softwares de TI](https://github.com/saleslima567-dotcom/Cadastro-de-Inventario-de-Softwares-de-TI.)** | Gestão de softwares e licenças por conta, com cadastro e edição de itens, acompanhamento de vencimentos, filtros e exportações CSV e JSON. | HTML, CSS, JavaScript, Cloudflare Workers, D1 |
 | **[Inventory Guard](https://inventory-guard.lokokaua567.workers.dev/app)** | API e painel de estoque com registro de pedidos, controle de compras simultâneas da última unidade e proteção contra baixa duplicada ao reenviar um pedido. **Em desenvolvimento, sem previsão de conclusão.** O painel exige chave de acesso. | TypeScript, Cloudflare Workers e D1 na publicação, Fastify e PostgreSQL na versão local |
 
-O LearnPlay é um protótipo acadêmico com pagamentos simulados e reprodução de vídeo demonstrativa.
+No **LearnPlay**, o aluno confirma o e-mail no cadastro, pode recuperar a senha e retomar o curso de onde parou. Ao concluir, pode emitir o certificado, salvar em PDF e compartilhar um link de verificação. A matrícula paga é simulada com Pix, crédito ou débito, CPF fictício opcional e comprovante em PDF.
 
 ### Uso de IA no desenvolvimento
 
