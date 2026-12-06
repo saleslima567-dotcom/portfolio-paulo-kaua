@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f3e9" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../theme.js" defer></script>
+    <title>LearnPlay | Paulo Kauã</title>
+    <meta name="description" content="Uma plataforma acadêmica para acompanhar cursos, atividades e certificados." />
+    <link rel="canonical" href="https://portfolio-paulo-kaua.paulokauan.workers.dev/projetos/learnplay/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="LearnPlay | Paulo Kauã" />
+    <meta property="og:description" content="Uma plataforma acadêmica para acompanhar cursos, atividades e certificados." />
+    <meta property="og:url" content="https://portfolio-paulo-kaua.paulokauan.workers.dev/projetos/learnplay/" />
+    <meta property="og:image" content="https://portfolio-paulo-kaua.paulokauan.workers.dev/assets/learnplay.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="case-page">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header wrap" id="inicio">
+      <a class="wordmark" href="../../" aria-label="Paulo Kauã, início">PK</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="../../#projetos">Projetos</a>
+        <a href="../../#sobre">Sobre</a>
+        <a href="../../#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-github" href="https://github.com/saleslima567-dotcom">GitHub <span aria-hidden="true">↗</span></a>
+        <button class="theme-switch" type="button" aria-label="Ativar tema escuro" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1 9 9 0 1 0 20.9 13.4Z"/></svg></button>
+      </div>
+    </header>
+    <main class="wrap case-main" id="conteudo">
+      <a class="text-link" href="../../#projetos"><span aria-hidden="true">←</span> Voltar aos projetos</a>
+      <article class="case-study learnplay">
+        <header class="case-intro">
+          <p class="project-type">01 / Plataforma de cursos · Projeto acadêmico</p>
+          <h1>LearnPlay</h1>
+          <p class="case-lead">O projeto reúne a experiência de quem procura um curso e a de quem prepara aulas e avaliações. A proposta é praticar o desenvolvimento de uma aplicação completa, da interface ao armazenamento de dados.</p>
+          <p class="stack">React · TypeScript · Python · Flask · PostgreSQL · Brevo</p>
+          <div class="project-links">
+            <a class="button" href="https://learnplay-lzk9.onrender.com/">Ver demonstração <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/saleslima567-dotcom/Learn-Play">Repositório e documentação <span aria-hidden="true">↗</span></a>
+          </div>
+        </header>
+        <figure class="project-figure">
+          <div class="project-image"><img src="../../assets/learnplay.webp" alt="Catálogo do LearnPlay com filtros e cartões de cursos" width="1200" height="780" /></div>
+          <figcaption>Catálogo de cursos do LearnPlay</figcaption>
+        </figure>
+        <div class="case-sections">
+          <section class="case-section"><h2>O percurso do aluno</h2><p>O aluno explora o catálogo, salva favoritos, acompanha o progresso e responde atividades por módulo. Ao concluir as aulas, pode emitir um certificado com seu nome e compartilhá-lo por um link de verificação.</p></section>
+          <section class="case-section"><h2>Como foi organizado</h2><p>O frontend React e TypeScript consome uma API REST em Flask. O PostgreSQL guarda os dados da versão hospedada; a execução local e os testes também utilizam SQLite. Brevo é utilizado para confirmação de cadastro e recuperação de senha.</p></section>
+          <section class="case-section"><h2>Regras de negócio</h2><p>A matrícula de cursos pagos depende da confirmação de um checkout demonstrativo. O painel do professor permite editar aulas e avaliações com tentativas por versão. O projeto tem quatro cursos iniciais, 13 aulas escritas, oito desafios e 24 questões, conforme a documentação do repositório.</p></section>
+          <section class="case-section"><h2>Limitações</h2><p>É um protótipo acadêmico. Os pagamentos são simulados, as aulas são escritas e a demonstração hospedada depende da disponibilidade do Render e do banco de dados.</p></section>
+          <section class="case-section"><h2>Desenvolvimento</h2><p>Usei inteligência artificial como apoio na implementação dos bancos de dados, enquanto praticava a integração das aplicações. O repositório documenta o que foi implementado e as limitações.</p></section>
+        </div>
+        <a class="text-link" href="https://github.com/saleslima567-dotcom/Learn-Play/blob/main/01_Passo_1_Arquitetura.md">Documentação de arquitetura <span aria-hidden="true">↗</span></a>
+      </article>
+      <aside class="case-next"><p>Outros projetos</p><div><a class="text-link" href="../inventario/">Inventário de Softwares <span aria-hidden="true">→</span></a><a class="text-link" href="../inventory-guard/">Inventory Guard <span aria-hidden="true">→</span></a></div></aside>
+    </main>
+    <footer class="site-footer wrap"><p>Paulo Kauã</p><a class="text-link" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a></footer>
+  </body>
+</html>

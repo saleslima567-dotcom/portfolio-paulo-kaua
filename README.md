@@ -35,7 +35,7 @@ portfolio-paulo-kaua/
 └── README.md
 ```
 
-Clone o repositório e abra `index.html` no navegador. Não é necessário executar `npm install` nem configurar banco de dados.
+Clone o repositório e execute `python -m http.server 8000` na raiz. Abra `http://localhost:8000/`. As páginas individuais utilizam URLs de diretório. Não é necessário executar `npm install` nem configurar banco de dados.
 
 ## Interface e acessibilidade
 
@@ -46,6 +46,13 @@ Clone o repositório e abra `index.html` no navegador. Não é necessário execu
 - Capturas do catálogo público do LearnPlay e da interface do Inventário. A captura do Inventário usa dados fictícios em ambiente local.
 - Navegação por âncoras, foco visível e atalho para pular direto ao conteúdo.
 
+## Qualidade técnica
+
+- Metadados individuais e URLs canônicas, sitemap e robots.txt.
+- Cabeçalhos de segurança em `_headers`, processados pelo Workers Static Assets; a efetividade deve ser conferida na URL publicada. Google Fonts continua autorizado; não há analytics nem formulário de coleta adicionado.
+- Testes estáticos: `python -m unittest discover -s tests`; teste de navegador: `python -m pip install playwright==1.57.0`, `python -m playwright install chromium`, `python tests/browser_check.py`. O teste local não valida cabeçalhos da Cloudflare, links externos ou conformidade WCAG integral.
+- Conteúdo dos estudos de caso baseado na documentação dos repositórios dos projetos; não representa nova auditoria das funcionalidades hospedadas.
+
 ## Publicação
 
 **URL cadastrada no projeto:** https://portfolio-paulo-kaua.paulokauan.workers.dev/
@@ -54,7 +61,7 @@ O portfólio está hospedado no **Cloudflare Workers** e possui integração **C
 
 ## Atualização dos projetos
 
-Os três projetos exibidos estão definidos no `index.html`. Se os recursos, links ou tecnologias mudarem, atualize a descrição, as tecnologias, os links e, quando necessário, as capturas de tela.
+Os três projetos exibidos estão definidos no `index.html`; os estudos de caso estão em `projetos/<nome>/index.html`. Se os recursos, links ou tecnologias mudarem, atualize a descrição, as tecnologias, os links e, quando necessário, as capturas de tela.
 
 Os links de demonstração devem ser conferidos antes de divulgar o portfólio em currículos ou candidaturas.
 

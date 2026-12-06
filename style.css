@@ -481,3 +481,26 @@ h2 {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Case studies: the same typography, color and rhythm as the home page. */
+.case-main { padding-block: 1.5rem clamp(3rem,6vw,5rem); }
+.case-study { --project-ink: #67364b; --project-mat: #e7dbe0; }
+.case-study.inventory { --project-ink: #48592e; --project-mat: #e4e8d9; }
+.case-study.inventory-guard { --project-ink: #185744; --project-mat: #dcebe2; }
+.case-intro { max-width: 48rem; padding-block: clamp(1.8rem,4vw,3.5rem) 2rem; }
+.case-intro h1 { font: 400 clamp(3.1rem,7.4vw,6.2rem)/.98 var(--display); letter-spacing: -.06em; overflow-wrap: anywhere; }
+.case-lead { max-width: 65ch; margin-top: 1rem; color: var(--muted); font-size: clamp(1rem,1.7vw,1.125rem); }
+.case-intro .stack { margin-block: 1.3rem .8rem; }
+.case-study .project-figure { max-width: 59rem; }
+.case-sections { margin-block: clamp(2rem,5vw,4rem) 1rem; }
+.case-section { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.8fr); gap: 1rem 3rem; border-top: 1px solid var(--line); padding-block: 1.5rem; }
+.case-section h2 { font-size: clamp(1.75rem,3vw,2.65rem); }
+.case-section p { max-width: 65ch; }
+.case-next { border-top: 1px solid var(--line); margin-top: 2.5rem; padding-top: 1rem; }
+.case-next p { font-weight: 800; font-size: .875rem; }
+.case-next > div { display: flex; gap: .5rem 1.5rem; flex-wrap: wrap; }
+[data-theme="dark"] .case-study { --project-ink: #e2b8cc; --project-mat: #3a3037; }
+[data-theme="dark"] .case-study.inventory { --project-ink: #c6d8aa; --project-mat: #303b2a; }
+[data-theme="dark"] .case-study.inventory-guard { --project-ink: #a7ddc6; --project-mat: #283b32; }
+@media(max-width:43rem) { .case-section { grid-template-columns: 1fr; gap: .75rem; } }
+@media(max-width:23rem) { .intro h1 { font-size: clamp(3.9rem, 19vw, 4.25rem); } .site-nav { column-gap: .7rem; } }
