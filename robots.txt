@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://portfolio-paulo-kaua.paulokauan.workers.dev/sitemap.xml

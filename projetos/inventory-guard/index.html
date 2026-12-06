@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f3e9" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../theme.js" defer></script>
+    <title>Inventory Guard | Paulo Kauã</title>
+    <meta name="description" content="Estudo de concorrência e idempotência em pedidos de estoque." />
+    <link rel="canonical" href="https://portfolio-paulo-kaua.paulokauan.workers.dev/projetos/inventory-guard/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Inventory Guard | Paulo Kauã" />
+    <meta property="og:description" content="Estudo de concorrência e idempotência em pedidos de estoque." />
+    <meta property="og:url" content="https://portfolio-paulo-kaua.paulokauan.workers.dev/projetos/inventory-guard/" />
+    <meta property="og:image" content="https://portfolio-paulo-kaua.paulokauan.workers.dev/assets/inventory-guard.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="case-page">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header wrap" id="inicio">
+      <a class="wordmark" href="../../" aria-label="Paulo Kauã, início">PK</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="../../#projetos">Projetos</a>
+        <a href="../../#sobre">Sobre</a>
+        <a href="../../#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-github" href="https://github.com/saleslima567-dotcom">GitHub <span aria-hidden="true">↗</span></a>
+        <button class="theme-switch" type="button" aria-label="Ativar tema escuro" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1 9 9 0 1 0 20.9 13.4Z"/></svg></button>
+      </div>
+    </header>
+    <main class="wrap case-main" id="conteudo">
+      <a class="text-link" href="../../#projetos"><span aria-hidden="true">←</span> Voltar aos projetos</a>
+      <article class="case-study inventory-guard">
+        <header class="case-intro">
+          <p class="project-type">03 / Estoque e pedidos · Em desenvolvimento</p>
+          <h1>Inventory Guard</h1>
+          <p class="case-lead">O projeto parte de uma pergunta concreta: o que acontece quando dois pedidos tentam comprar a última unidade de um produto ao mesmo tempo?</p>
+          <p class="stack">TypeScript · Workers · D1 · Fastify · PostgreSQL</p>
+          <div class="project-links">
+            <a class="button" href="https://inventory-guard.lokokaua567.workers.dev/app">Abrir tela de acesso <span aria-hidden="true">↗</span></a>
+          </div>
+        </header>
+        <figure class="project-figure">
+          <div class="project-image"><img src="../../assets/inventory-guard.jpg" alt="Tela de acesso do Inventory Guard com ilustração de duas solicitações para a última unidade" width="1200" height="780" /></div>
+          <figcaption>Tela de acesso do Inventory Guard</figcaption>
+        </figure>
+        <div class="case-sections">
+          <section class="case-section"><h2>O problema</h2><p>Consultar o estoque antes de atualizá-lo em operações separadas pode permitir que duas solicitações consumam a mesma unidade. A regra precisa ser garantida pelo banco, e não apenas pela interface.</p></section>
+          <section class="case-section"><h2>A solução técnica</h2><p>A versão local usa Fastify e PostgreSQL. A reserva utiliza uma atualização condicional dentro de uma transação; a chave de idempotência evita baixar o estoque novamente ao repetir a mesma solicitação. A versão publicada utiliza Cloudflare Workers e D1.</p></section>
+          <section class="case-section"><h2>Como o comportamento é estudado</h2><p>Os testes de integração cobrem dois cenários: pedidos simultâneos para a última unidade e o reenvio da mesma tentativa de checkout. O painel permite consultar produtos, registrar pedidos e demonstrar o cenário.</p></section>
+          <section class="case-section"><h2>Limitações</h2><p>Projeto em desenvolvimento, sem previsão de conclusão. O painel hospedado exige chave de acesso. A versão local é uma API de estudo e ainda não inclui autenticação por empresa, reserva com expiração ou os controles de uma operação comercial.</p></section>
+          <section class="case-section"><h2>Desenvolvimento</h2><p>Usei inteligência artificial como apoio na implementação dos bancos de dados, enquanto praticava a integração das aplicações.</p></section>
+        </div>
+        
+      </article>
+      <aside class="case-next"><p>Outros projetos</p><div><a class="text-link" href="../learnplay/">LearnPlay <span aria-hidden="true">→</span></a><a class="text-link" href="../inventario/">Inventário de Softwares <span aria-hidden="true">→</span></a></div></aside>
+    </main>
+    <footer class="site-footer wrap"><p>Paulo Kauã</p><a class="text-link" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a></footer>
+  </body>
+</html>

@@ -4,8 +4,18 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#f5f3e9" />
+    <link rel="canonical" href="https://portfolio-paulo-kaua.paulokauan.workers.dev/" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <script src="theme.js" defer></script>
     <meta name="description" content="Portfólio de Paulo Kauã, estudante de Análise e Desenvolvimento de Sistemas. Conheça o LearnPlay, o Inventário de Softwares e o Inventory Guard." />
     <title>Paulo Kauã | Portfólio de desenvolvimento web</title>
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Paulo Kauã | Portfólio de desenvolvimento web" />
+    <meta property="og:description" content="Projetos de desenvolvimento web, formação e contato profissional." />
+    <meta property="og:url" content="https://portfolio-paulo-kaua.paulokauan.workers.dev/" />
+    <meta property="og:image" content="https://portfolio-paulo-kaua.paulokauan.workers.dev/assets/learnplay.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
@@ -21,9 +31,10 @@
         <a href="#sobre">Sobre</a>
         <a href="#contato">Contato</a>
       </nav>
-      <a class="header-github" href="https://github.com/saleslima567-dotcom">
-        GitHub <span class="arrow" aria-hidden="true">↗︎</span>
-      </a>
+      <div class="header-actions">
+        <a class="header-github" href="https://github.com/saleslima567-dotcom">GitHub <span class="arrow" aria-hidden="true">↗︎</span></a>
+        <button class="theme-switch" type="button" aria-label="Ativar tema escuro" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1 9 9 0 1 0 20.9 13.4Z"/></svg></button>
+      </div>
     </header>
 
     <main id="conteudo">
@@ -32,8 +43,9 @@
           <h1 id="nome">Paulo <em>Kauã</em></h1>
           <div class="intro-copy">
             <p class="role">Desenvolvedor web em formação</p>
-            <p>Estudo Análise e Desenvolvimento de Sistemas. Nestes projetos, trabalhei da interface ao banco de dados.</p>
-            <a class="text-link" href="#projetos">Ver meus projetos <span aria-hidden="true">↓</span></a>
+            <p>Estudante de Análise e Desenvolvimento de Sistemas e do curso técnico em Informática. Nestes projetos, trabalhei da interface ao banco de dados.</p>
+            <p class="intro-location">Ceará, Brasil · Aberto a oportunidades de estágio</p>
+            <div class="intro-links"><a class="text-link" href="#projetos">Ver meus projetos <span aria-hidden="true">↓</span></a><a class="text-link" href="https://www.linkedin.com/in/kau%C3%A3-sales-02138a381/">LinkedIn <span class="arrow" aria-hidden="true">↗︎</span></a></div>
           </div>
         </section>
 
@@ -45,7 +57,7 @@
             </a>
           </header>
 
-          <article class="project learnplay" aria-labelledby="learnplay-titulo">
+          <article class="project learnplay" id="learnplay" aria-labelledby="learnplay-titulo">
             <header class="project-heading">
               <p class="project-type">Plataforma de cursos</p>
               <h3 id="learnplay-titulo">LearnPlay</h3>
@@ -59,8 +71,8 @@
             </figure>
 
             <div class="project-copy">
-              <p>O aluno pode buscar cursos e aulas, salvar favoritos e retomar de onde parou. O cadastro confirma o e-mail por um link, e a recuperação de senha usa o endereço da conta.</p>
-              <p>Ao concluir as aulas, o aluno confirma seu nome completo para emitir o certificado, que pode ser salvo em PDF e compartilhado por um link de verificação. As matrículas pagas têm checkout simulado e comprovante em PDF.</p>
+              <p>Plataforma acadêmica com catálogo, aulas escritas, exercícios por módulo e acompanhamento do progresso. Ao concluir um curso, o aluno pode emitir um certificado com link de verificação.</p>
+              <p>O painel do professor permite editar aulas e avaliações. O cadastro e a recuperação de senha usam e-mail.</p>
               <p class="stack">React · TypeScript · Flask · PostgreSQL · Brevo</p>
               <div class="project-links">
                 <a class="button" href="https://learnplay-lzk9.onrender.com/" aria-label="Ver demonstração do LearnPlay">
@@ -69,12 +81,13 @@
                 <a class="text-link" href="https://github.com/saleslima567-dotcom/Learn-Play" aria-label="Ver código do LearnPlay no GitHub">
                   Ver código <span class="arrow" aria-hidden="true">↗︎</span>
                 </a>
+                <a class="text-link detail-link" href="projetos/learnplay/" aria-label="Detalhes do projeto LearnPlay">Detalhes do projeto <span aria-hidden="true">→</span></a>
               </div>
               <p class="project-note">Protótipo acadêmico com simulação de Pix, crédito e débito.</p>
             </div>
           </article>
 
-          <article class="project inventory" aria-labelledby="inventario-titulo">
+          <article class="project inventory" id="inventario" aria-labelledby="inventario-titulo">
             <header class="project-heading">
               <p class="project-type">Gestão de licenças</p>
               <h3 id="inventario-titulo">Inventário de Softwares</h3>
@@ -98,6 +111,7 @@
                 <a class="text-link" href="https://github.com/saleslima567-dotcom/Cadastro-de-Inventario-de-Softwares-de-TI." aria-label="Ver código do Inventário de Softwares no GitHub">
                   Ver código <span class="arrow" aria-hidden="true">↗︎</span>
                 </a>
+                <a class="text-link detail-link" href="projetos/inventario/" aria-label="Detalhes do projeto Inventário de Softwares">Detalhes do projeto <span aria-hidden="true">→</span></a>
               </div>
               <p class="project-note">Os avisos de renovação aparecem no painel do sistema.</p>
             </div>
@@ -116,7 +130,7 @@
             </figure>
 
             <div class="project-copy">
-              <p><strong>Em desenvolvimento, sem previsão de conclusão.</strong></p>
+              <p><strong>Em desenvolvimento.</strong></p>
               <p>API e painel de estoque para cadastrar produtos, registrar pedidos e acompanhar as movimentações.</p>
               <p>Quando dois pedidos disputam a última unidade, o banco aprova apenas um. Reenviar o mesmo pedido retorna o registro anterior sem baixar o estoque de novo.</p>
               <p class="stack">TypeScript · Cloudflare Workers · D1 · Fastify e PostgreSQL na versão local</p>
@@ -124,8 +138,9 @@
                 <a class="button" href="https://inventory-guard.lokokaua567.workers.dev/app" aria-label="Abrir o painel protegido do Inventory Guard">
                   Abrir Inventory Guard <span class="arrow" aria-hidden="true">↗︎</span>
                 </a>
+                <a class="text-link detail-link" href="projetos/inventory-guard/" aria-label="Detalhes do projeto Inventory Guard">Detalhes do projeto <span aria-hidden="true">→</span></a>
               </div>
-              <p class="project-note">O painel publicado exige uma chave de acesso.</p>
+              <p class="project-note">O painel publicado exige uma chave de acesso. O projeto ainda não tem previsão de conclusão.</p>
             </div>
           </article>
         </section>
@@ -136,6 +151,13 @@
             <p class="about-lead">Gosto de entender o que acontece depois de um clique.</p>
             <p>Tenho estudado como a interface conversa com o servidor, quais regras a API aplica e como os dados ficam salvos. Também coloco os projetos no ar para acompanhar o processo inteiro, do código ao deploy.</p>
             <p>Na implementação dos bancos de dados destes projetos, usei inteligência artificial como apoio enquanto praticava a integração com PostgreSQL e Cloudflare D1.</p>
+            <div class="education">
+              <h3>Formação</h3>
+              <dl>
+                <div><dt>Análise e Desenvolvimento de Sistemas</dt><dd>UNINASSAU · Em andamento</dd></div>
+                <div><dt>Técnico em Informática</dt><dd>Senac · Em andamento</dd></div>
+              </dl>
+            </div>
             <div class="toolkit">
               <h3>Ferramentas que uso</h3>
               <p>Além das tecnologias dos projetos, uso GitHub Actions para automatizar verificações, pytest para testar a API do LearnPlay e Docker para rodar o projeto localmente.</p>
@@ -150,9 +172,10 @@
             <h2 id="titulo-contato">Contato</h2>
             <p>Estou aberto a oportunidades em desenvolvimento web.</p>
           </div>
-          <a class="contact-link" href="mailto:saleslima567@gmail.com">
-            saleslima567@gmail.com <span class="arrow" aria-hidden="true">↗︎</span>
-          </a>
+          <div class="contact-channels">
+            <a class="contact-link" href="mailto:saleslima567@gmail.com">saleslima567@gmail.com <span class="arrow" aria-hidden="true">↗︎</span></a>
+            <div class="contact-social"><a href="https://www.linkedin.com/in/kau%C3%A3-sales-02138a381/">LinkedIn <span class="arrow" aria-hidden="true">↗︎</span></a><a href="https://github.com/saleslima567-dotcom">GitHub <span class="arrow" aria-hidden="true">↗︎</span></a></div>
+          </div>
         </div>
       </section>
     </main>

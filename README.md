@@ -2,7 +2,7 @@
 
 Portfólio pessoal de um estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedor web em formação. O site reúne projetos selecionados, tecnologias que venho utilizando e formas de contato.
 
-**[Acessar portfólio](https://portfolio-paulo-kaua.lokokaua567.workers.dev/)** · **[Perfil no GitHub](https://github.com/saleslima567-dotcom)**
+**[Acessar portfólio](https://portfolio-paulo-kaua.paulokauan.workers.dev/)** · **[Perfil no GitHub](https://github.com/saleslima567-dotcom)**
 
 ## Projetos apresentados
 
@@ -22,36 +22,46 @@ Usei inteligência artificial como apoio na implementação dos bancos de dados 
 
 ## Como executar o portfólio
 
-O portfólio é um site estático escrito em HTML e CSS. Pode ser aberto sem instalar dependências ou iniciar um servidor.
+O portfólio é um site estático escrito em HTML e CSS, com JavaScript mínimo para alternância de tema. Pode ser aberto sem instalar dependências ou iniciar um servidor.
 
 ```text
 portfolio-paulo-kaua/
 ├── index.html   # Conteúdo, projetos e links
 ├── style.css    # Layout, estilo visual e responsividade
-├── assets/      # Capturas das interfaces
+├── theme.js     # Alternância de tema com preferência local
+├── assets/      # Capturas das interfaces e favicon
 ├── wrangler.jsonc # Configuração de deploy e previews Cloudflare
 ├── .assetsignore  # Exclui arquivos internos da publicação
 └── README.md
 ```
 
-Clone o repositório e abra `index.html` no navegador. Não é necessário executar `npm install` nem configurar banco de dados.
+Clone o repositório e execute `python -m http.server 8000` na raiz. Abra `http://localhost:8000/`. As páginas individuais utilizam URLs de diretório. Não é necessário executar `npm install` nem configurar banco de dados.
 
 ## Interface e acessibilidade
 
 - Layout responsivo para desktop e celular.
-- Identidade visual do portfólio em tons de creme e verde.
+- Identidade editorial em creme e verde, com tema escuro opcional.
+- Transições discretas, respeitando a preferência por movimento reduzido.
+- Formação e contatos profissionais (LinkedIn e GitHub).
 - Capturas do catálogo público do LearnPlay e da interface do Inventário. A captura do Inventário usa dados fictícios em ambiente local.
 - Navegação por âncoras, foco visível e atalho para pular direto ao conteúdo.
 
+## Qualidade técnica
+
+- Metadados individuais e URLs canônicas, sitemap e robots.txt.
+- Cabeçalhos de segurança em `_headers`, processados pelo Workers Static Assets; a efetividade deve ser conferida na URL publicada. Google Fonts continua autorizado; não há analytics nem formulário de coleta adicionado.
+- Testes estáticos: `python -m unittest discover -s tests`; teste de navegador: `python -m pip install playwright==1.57.0`, `python -m playwright install chromium`, `python tests/browser_check.py`. O teste local não valida cabeçalhos da Cloudflare, links externos ou conformidade WCAG integral.
+- Conteúdo dos estudos de caso baseado na documentação dos repositórios dos projetos; não representa nova auditoria das funcionalidades hospedadas.
+
 ## Publicação
 
-**URL cadastrada no projeto:** https://portfolio-paulo-kaua.lokokaua567.workers.dev/
+**URL cadastrada no projeto:** https://portfolio-paulo-kaua.paulokauan.workers.dev/
 
 O portfólio está hospedado no **Cloudflare Workers** e possui integração **Cloudflare Workers Builds com a branch `main` do GitHub**. Após um commit integrado à `main`, a Cloudflare executa o build e o deploy; confira o resultado no histórico de builds antes de considerar a versão publicada. Pull Requests podem receber versões de preview. A configuração está em `wrangler.jsonc`, e `.assetsignore` exclui os arquivos internos do Git e documentos que não pertencem ao site.
 
 ## Atualização dos projetos
 
-Os três projetos exibidos estão definidos no `index.html`. Se os recursos, links ou tecnologias mudarem, atualize a descrição, as tecnologias, os links e, quando necessário, as capturas de tela.
+Os três projetos exibidos estão definidos no `index.html`; os estudos de caso estão em `projetos/<nome>/index.html`. Se os recursos, links ou tecnologias mudarem, atualize a descrição, as tecnologias, os links e, quando necessário, as capturas de tela.
 
 Os links de demonstração devem ser conferidos antes de divulgar o portfólio em currículos ou candidaturas.
 

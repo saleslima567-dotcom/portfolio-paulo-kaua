@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f5f3e9" />
+    <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400..800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../../style.css" />
+    <script src="../../theme.js" defer></script>
+    <title>Inventário de Softwares | Paulo Kauã</title>
+    <meta name="description" content="Controle de softwares, vencimentos e licenças separados por conta." />
+    <link rel="canonical" href="https://portfolio-paulo-kaua.paulokauan.workers.dev/projetos/inventario/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Inventário de Softwares | Paulo Kauã" />
+    <meta property="og:description" content="Controle de softwares, vencimentos e licenças separados por conta." />
+    <meta property="og:url" content="https://portfolio-paulo-kaua.paulokauan.workers.dev/projetos/inventario/" />
+    <meta property="og:image" content="https://portfolio-paulo-kaua.paulokauan.workers.dev/assets/inventario.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+  </head>
+  <body class="case-page">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header wrap" id="inicio">
+      <a class="wordmark" href="../../" aria-label="Paulo Kauã, início">PK</a>
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a href="../../#projetos">Projetos</a>
+        <a href="../../#sobre">Sobre</a>
+        <a href="../../#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a class="header-github" href="https://github.com/saleslima567-dotcom">GitHub <span aria-hidden="true">↗</span></a>
+        <button class="theme-switch" type="button" aria-label="Ativar tema escuro" hidden><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M20.9 13.4A9 9 0 0 1 10.6 3.1 9 9 0 1 0 20.9 13.4Z"/></svg></button>
+      </div>
+    </header>
+    <main class="wrap case-main" id="conteudo">
+      <a class="text-link" href="../../#projetos"><span aria-hidden="true">←</span> Voltar aos projetos</a>
+      <article class="case-study inventory">
+        <header class="case-intro">
+          <p class="project-type">02 / Gestão de licenças · Aplicação web</p>
+          <h1>Inventário de Softwares</h1>
+          <p class="case-lead">O objetivo é organizar licenças de software em uma lista consultável, em vez de depender de anotações dispersas. Cada conta tem seu próprio inventário e indicadores de renovação.</p>
+          <p class="stack">HTML · CSS · JavaScript · Cloudflare Workers · D1</p>
+          <div class="project-links">
+            <a class="button" href="https://cadastro-de-inventario-de-softwares-de-ti.lokokaua567.workers.dev/">Ver demonstração <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/saleslima567-dotcom/Cadastro-de-Inventario-de-Softwares-de-TI.">Repositório e documentação <span aria-hidden="true">↗</span></a>
+          </div>
+        </header>
+        <figure class="project-figure">
+          <div class="project-image"><img src="../../assets/inventario.webp" alt="Painel do inventário com indicadores de vencimento e tabela de softwares" width="1200" height="780" /></div>
+          <figcaption>Painel do inventário com dados de demonstração</figcaption>
+        </figure>
+        <div class="case-sections">
+          <section class="case-section"><h2>O que o sistema faz</h2><p>Permite cadastrar, editar, consultar e excluir softwares. O painel calcula licenças vencidas e próximas do vencimento, oferece pesquisa e filtros e permite exportar os registros em CSV ou JSON.</p></section>
+          <section class="case-section"><h2>Decisão de arquitetura</h2><p>A interface utiliza HTML, CSS e JavaScript sem framework. A API REST executa em Cloudflare Workers e guarda os dados em D1 (SQLite). As sessões e as consultas são vinculadas à conta autenticada.</p></section>
+          <section class="case-section"><h2>O que pude praticar</h2><p>Separação de dados por usuário, validação de campos, prevenção de registros duplicados e cálculo de vencimentos. O repositório inclui testes automatizados de autenticação e operações do inventário.</p></section>
+          <section class="case-section"><h2>Limitações</h2><p>Os avisos aparecem dentro do painel; não há envio de e-mails de renovação. O JSON pode ser baixado como cópia, mas a restauração automática ainda não foi implementada.</p></section>
+          <section class="case-section"><h2>Desenvolvimento</h2><p>Usei inteligência artificial como apoio na implementação dos bancos de dados, enquanto praticava a integração das aplicações. O repositório documenta o que foi implementado e as limitações.</p></section>
+        </div>
+        
+      </article>
+      <aside class="case-next"><p>Outros projetos</p><div><a class="text-link" href="../learnplay/">LearnPlay <span aria-hidden="true">→</span></a><a class="text-link" href="../inventory-guard/">Inventory Guard <span aria-hidden="true">→</span></a></div></aside>
+    </main>
+    <footer class="site-footer wrap"><p>Paulo Kauã</p><a class="text-link" href="#inicio">Voltar ao topo <span aria-hidden="true">↑</span></a></footer>
+  </body>
+</html>
