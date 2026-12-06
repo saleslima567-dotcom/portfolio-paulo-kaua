@@ -2,7 +2,7 @@
 
 Portfólio pessoal de um estudante de **Análise e Desenvolvimento de Sistemas** e desenvolvedor web em formação. O site reúne projetos selecionados, tecnologias que venho utilizando e formas de contato.
 
-**[Acessar portfólio](https://portfolio-paulo-kaua.lokokaua567.workers.dev/)** · **[Perfil no GitHub](https://github.com/saleslima567-dotcom)**
+**[Acessar portfólio](https://portfolio-paulo-kaua.paulokauan.workers.dev/)** · **[Perfil no GitHub](https://github.com/saleslima567-dotcom)**
 
 ## Projetos apresentados
 
@@ -22,13 +22,14 @@ Usei inteligência artificial como apoio na implementação dos bancos de dados 
 
 ## Como executar o portfólio
 
-O portfólio é um site estático escrito em HTML e CSS. Pode ser aberto sem instalar dependências ou iniciar um servidor.
+O portfólio é um site estático escrito em HTML e CSS, com JavaScript mínimo para alternância de tema. Pode ser aberto sem instalar dependências ou iniciar um servidor.
 
 ```text
 portfolio-paulo-kaua/
 ├── index.html   # Conteúdo, projetos e links
 ├── style.css    # Layout, estilo visual e responsividade
-├── assets/      # Capturas das interfaces
+├── theme.js     # Alternância de tema com preferência local
+├── assets/      # Capturas das interfaces e favicon
 ├── wrangler.jsonc # Configuração de deploy e previews Cloudflare
 ├── .assetsignore  # Exclui arquivos internos da publicação
 └── README.md
@@ -39,13 +40,15 @@ Clone o repositório e abra `index.html` no navegador. Não é necessário execu
 ## Interface e acessibilidade
 
 - Layout responsivo para desktop e celular.
-- Identidade visual do portfólio em tons de creme e verde.
+- Identidade editorial em creme e verde, com tema escuro opcional.
+- Transições discretas, respeitando a preferência por movimento reduzido.
+- Formação e contatos profissionais (LinkedIn e GitHub).
 - Capturas do catálogo público do LearnPlay e da interface do Inventário. A captura do Inventário usa dados fictícios em ambiente local.
 - Navegação por âncoras, foco visível e atalho para pular direto ao conteúdo.
 
 ## Publicação
 
-**URL cadastrada no projeto:** https://portfolio-paulo-kaua.lokokaua567.workers.dev/
+**URL cadastrada no projeto:** https://portfolio-paulo-kaua.paulokauan.workers.dev/
 
 O portfólio está hospedado no **Cloudflare Workers** e possui integração **Cloudflare Workers Builds com a branch `main` do GitHub**. Após um commit integrado à `main`, a Cloudflare executa o build e o deploy; confira o resultado no histórico de builds antes de considerar a versão publicada. Pull Requests podem receber versões de preview. A configuração está em `wrangler.jsonc`, e `.assetsignore` exclui os arquivos internos do Git e documentos que não pertencem ao site.
 

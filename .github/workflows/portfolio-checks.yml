@@ -1,0 +1,17 @@
+name: Portfolio checks
+on:
+  push:
+    branches: [main, refino-editorial]
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  static:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m unittest discover -s tests
+      - run: node --check theme.js
