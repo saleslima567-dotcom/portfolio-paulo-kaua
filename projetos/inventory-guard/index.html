@@ -45,7 +45,6 @@
           <p class="stack">TypeScript · Workers · D1 · Fastify · PostgreSQL</p>
           <div class="project-links">
             <a class="button" href="https://inventory-guard.lokokaua567.workers.dev/app">Abrir tela de acesso <span aria-hidden="true">↗</span></a>
-            <a class="text-link" href="https://github.com/saleslima567-dotcom/inventory-guard">Repositório e documentação <span aria-hidden="true">↗</span></a>
           </div>
         </header>
         <figure class="project-figure">
@@ -55,9 +54,9 @@
         <div class="case-sections">
           <section class="case-section"><h2>O problema</h2><p>Consultar o estoque antes de atualizá-lo em operações separadas pode permitir que duas solicitações consumam a mesma unidade. A regra precisa ser garantida pelo banco, e não apenas pela interface.</p></section>
           <section class="case-section"><h2>A solução técnica</h2><p>A versão local usa Fastify e PostgreSQL. A reserva utiliza uma atualização condicional dentro de uma transação; a chave de idempotência evita baixar o estoque novamente ao repetir a mesma solicitação. A versão publicada utiliza Cloudflare Workers e D1.</p></section>
-          <section class="case-section"><h2>Como o comportamento é estudado</h2><p>O repositório documenta testes de integração com solicitações concorrentes para uma única unidade e de repetição da mesma tentativa de checkout. O painel permite consultar produtos, registrar pedidos e demonstrar o cenário.</p></section>
+          <section class="case-section"><h2>Como o comportamento é estudado</h2><p>Os testes de integração cobrem dois cenários: pedidos simultâneos para a última unidade e o reenvio da mesma tentativa de checkout. O painel permite consultar produtos, registrar pedidos e demonstrar o cenário.</p></section>
           <section class="case-section"><h2>Limitações</h2><p>Projeto em desenvolvimento, sem previsão de conclusão. O painel hospedado exige chave de acesso. A versão local é uma API de estudo e ainda não inclui autenticação por empresa, reserva com expiração ou os controles de uma operação comercial.</p></section>
-          <section class="case-section"><h2>Desenvolvimento</h2><p>Usei inteligência artificial como apoio na implementação dos bancos de dados, enquanto praticava a integração das aplicações. O repositório documenta o que foi implementado e as limitações.</p></section>
+          <section class="case-section"><h2>Desenvolvimento</h2><p>Usei inteligência artificial como apoio na implementação dos bancos de dados, enquanto praticava a integração das aplicações.</p></section>
         </div>
         
       </article>
