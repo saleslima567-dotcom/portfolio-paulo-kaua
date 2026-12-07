@@ -42,9 +42,9 @@
           <p class="project-type">01 / Plataforma de cursos · Projeto acadêmico</p>
           <h1>LearnPlay</h1>
           <p class="case-lead">O projeto reúne a experiência de quem procura um curso e a de quem prepara aulas e avaliações. A proposta é praticar o desenvolvimento de uma aplicação completa, da interface ao armazenamento de dados.</p>
-          <p class="stack">React · TypeScript · Python · Flask · PostgreSQL · Brevo</p>
+          <p class="stack">React · TypeScript · Cloudflare Workers · D1 · Brevo</p>
           <div class="project-links">
-            <a class="button" href="https://learnplay-lzk9.onrender.com/">Ver demonstração <span aria-hidden="true">↗</span></a>
+            <a class="button" href="https://learnplay-original.saleslima567.workers.dev/">Ver demonstração <span aria-hidden="true">↗</span></a>
             <a class="text-link" href="https://github.com/saleslima567-dotcom/Learn-Play">Repositório e documentação <span aria-hidden="true">↗</span></a>
           </div>
         </header>
@@ -54,9 +54,9 @@
         </figure>
         <div class="case-sections">
           <section class="case-section"><h2>O percurso do aluno</h2><p>O aluno explora o catálogo, salva favoritos, acompanha o progresso e responde atividades por módulo. Ao concluir as aulas, pode emitir um certificado com seu nome e compartilhá-lo por um link de verificação.</p></section>
-          <section class="case-section"><h2>Como foi organizado</h2><p>O frontend React e TypeScript consome uma API REST em Flask. O PostgreSQL guarda os dados da versão hospedada; a execução local e os testes também utilizam SQLite. Brevo é utilizado para confirmação de cadastro e recuperação de senha.</p></section>
+          <section class="case-section"><h2>Como foi organizado</h2><p>A versão pública serve o frontend React e TypeScript e a API REST no Cloudflare Workers, com os dados no Cloudflare D1. A implementação original usa Flask e PostgreSQL, com opção de SQLite no ambiente local. Brevo é utilizado para confirmação de cadastro e recuperação de senha.</p></section>
           <section class="case-section"><h2>Regras de negócio</h2><p>A matrícula de cursos pagos depende da confirmação de um checkout demonstrativo. O painel do professor permite editar aulas e avaliações com tentativas por versão. O projeto tem quatro cursos iniciais, 13 aulas escritas, oito desafios e 24 questões, conforme a documentação do repositório.</p></section>
-          <section class="case-section"><h2>Limitações</h2><p>É um protótipo acadêmico. Os pagamentos são simulados, as aulas são escritas e a demonstração hospedada depende da disponibilidade do Render e do banco de dados.</p></section>
+          <section class="case-section"><h2>Limitações</h2><p>É um protótipo acadêmico. Os pagamentos são simulados, as aulas são escritas e a versão pública está no plano gratuito do Cloudflare, sujeita aos limites de uso da hospedagem.</p></section>
           <section class="case-section"><h2>Desenvolvimento</h2><p>Usei inteligência artificial como apoio na implementação dos bancos de dados, enquanto praticava a integração das aplicações. O repositório documenta o que foi implementado e as limitações.</p></section>
         </div>
         <a class="text-link" href="https://github.com/saleslima567-dotcom/Learn-Play/blob/main/01_Passo_1_Arquitetura.md">Documentação de arquitetura <span aria-hidden="true">↗</span></a>

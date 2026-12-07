@@ -8,7 +8,7 @@ Portfólio pessoal de um estudante de **Análise e Desenvolvimento de Sistemas**
 
 | Projeto | Descrição | Tecnologias |
 | --- | --- | --- |
-| **[LearnPlay](https://github.com/saleslima567-dotcom/Learn-Play)** | Plataforma acadêmica de ensino com quatro cursos, 13 aulas escritas e 24 questões em oito módulos. Inclui acompanhamento de progresso, painel do professor para editar aulas e avaliações, e emissão de certificados. | React, TypeScript, Flask, PostgreSQL, Brevo |
+| **[LearnPlay](https://github.com/saleslima567-dotcom/Learn-Play)** | Plataforma acadêmica de ensino com quatro cursos, 13 aulas escritas e 24 questões em oito módulos. Inclui acompanhamento de progresso, painel do professor para editar aulas e avaliações, e emissão de certificados. | React, TypeScript, Cloudflare Workers, D1, Brevo |
 | **[Inventário de Softwares de TI](https://github.com/saleslima567-dotcom/Cadastro-de-Inventario-de-Softwares-de-TI.)** | Gestão de softwares e licenças por conta, com cadastro e edição de itens, acompanhamento de vencimentos, filtros e exportações CSV e JSON. | HTML, CSS, JavaScript, Cloudflare Workers, D1 |
 | **[Inventory Guard](https://inventory-guard.lokokaua567.workers.dev/app)** | API e painel de estoque com registro de pedidos, controle de compras simultâneas da última unidade e proteção contra baixa duplicada ao reenviar um pedido. **Em desenvolvimento, sem previsão de conclusão.** O painel exige chave de acesso. | TypeScript, Cloudflare Workers e D1 na publicação, Fastify e PostgreSQL na versão local |
 
@@ -18,7 +18,7 @@ No **LearnPlay**, o aluno confirma o e-mail no cadastro, pode recuperar a senha 
 
 Usei inteligência artificial como apoio na implementação dos bancos de dados dos projetos apresentados. Esse trabalho faz parte da minha prática com a integração das aplicações ao PostgreSQL e ao Cloudflare D1.
 
-[LearnPlay no Render](https://learnplay-lzk9.onrender.com/) · [Inventário de Softwares no Cloudflare](https://cadastro-de-inventario-de-softwares-de-ti.lokokaua567.workers.dev/) · [Tela de acesso do Inventory Guard](https://inventory-guard.lokokaua567.workers.dev/app)
+[LearnPlay no Cloudflare](https://learnplay-original.saleslima567.workers.dev/) · [Inventário de Softwares no Cloudflare](https://cadastro-de-inventario-de-softwares-de-ti.lokokaua567.workers.dev/) · [Tela de acesso do Inventory Guard](https://inventory-guard.lokokaua567.workers.dev/app)
 
 ## Como executar o portfólio
 
